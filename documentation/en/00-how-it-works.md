@@ -88,10 +88,16 @@ camera streaming, and Sentry mode review — from anywhere with internet.
 
 ### The T-Box — small device installed in the car
 
-A small box wired into the car. It gives the car its own always-on 4G internet
-and a dedicated GPS. It also relays the factory key fob, so your phone can lock,
-unlock, open the trunk and remote-start the car even when the car is fully off
-and the head unit is asleep. It runs the keyless proximity unlock too.
+A small box that plugs into the car's **OBD port** through a dedicated adapter.
+No cutting or splicing into the car's wiring is needed for a standard install —
+the OBD adapter provides power and the data link. Hard-wiring directly to the
+car's wires is supported as an optional install for users who want the OBD port
+free.
+
+It gives the car its own always-on 4G internet and a dedicated GPS. It also
+relays the factory key fob, so your phone can lock, unlock, open the trunk and
+remote-start the car even when the car is fully off and the head unit is
+asleep. It runs the keyless proximity unlock too.
 
 **Optional but powerful.** Without a T-Box you can still use the companion app,
 but only while the car is on (or while the head unit is awake on Wi-Fi).
@@ -218,10 +224,12 @@ Yuan Plus, Sea Lion, Denza, Leopard and others). The full table is in
 
 ### What is a T-Box exactly? Is it a SIM card?
 
-It is a small electronics box installed once in the car. It contains its own
-4G modem (with a SIM), its own GPS receiver, and a relay that mimics the
-factory key fob. It is what makes the car reachable when it is fully shut off
-and parked — and what makes the keyless phone unlock work.
+It is a small electronics box installed once in the car. It plugs into the
+**OBD port** through a dedicated adapter (no wire-cutting needed); hard-wiring
+to the car's wires is an optional alternative install. It contains its own 4G
+modem (with a SIM), its own GPS receiver, and a relay that mimics the factory
+key fob. It is what makes the car reachable when it is fully shut off and
+parked — and what makes the keyless phone unlock work.
 
 ### Do I need a T-Box?
 
@@ -241,10 +249,13 @@ RTT (round-trip-time) check makes signal-relay attacks ineffective.
 ### Will it drain my 12V battery?
 
 No. The car app is paused when the car is off. The T-Box has a tiny idle draw
-and is sized to be safe over many days of parking — it has its own buffer
-battery and steps down to a low-power mode automatically. If anything in the
-ecosystem looks like it is keeping the car awake, that is a bug — please send a
-diagnostic bundle.
+and is sized to be safe over many days of parking; it steps down to a
+low-power mode automatically. The T-Box itself does **not** contain any
+internal battery — it draws only from the car. It is designed to be fully
+fire-protected: any voltage or power abnormality (over-voltage, under-voltage,
+short, surge) disables the T-Box immediately, so a fault in the T-Box cannot
+damage the car or its electrics. If anything in the ecosystem looks like it
+is keeping the car awake, that is a bug — please send a diagnostic bundle.
 
 ### Can BYD update break it?
 
@@ -263,8 +274,8 @@ sends them when the cloud is back. Nothing breaks permanently.
 
 In-app updates are coming in v2.0 (an **Update** button on the About screen
 with release notes and a progress bar), but they are **temporarily disabled**
-until the first fully stable v2.x release. For now, install updates manually
-via ADB or USB stick — see [Installation](02-installation.md).
+until the first fully stable v2.x release. For now, install updates manually —
+see [Installation](02-installation.md).
 
 ### What if my car is not in the supported list?
 

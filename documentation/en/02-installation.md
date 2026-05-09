@@ -19,7 +19,7 @@ ADB (Android Debug Bridge) must be enabled on the head unit for the app to work.
 > [!WARNING]
 > Enabling ADB on DiLink 5.0 and newer requires a paid unlock procedure. On DiLink 3.0/4.0 this step is simpler and may not require payment.
 
-Detailed instructions for enabling ADB are available in the [BYDBoost Telegram group](https://t.me/bydboost/20597/20600). The group contains step-by-step guides for all DiLink versions.
+Search the internet for the **ADB unlock procedure** for your specific car — the steps differ by model and DiLink version, and there is no single procedure that fits every vehicle.
 
 Once ADB is enabled, make sure the following toggles are turned on in the Developer Options menu:
 
