@@ -28,15 +28,15 @@ The car app alone runs without a phone, an OBD adapter, or any cloud account. Ad
 - **Debug Control Panel / Панель налагодження** — Verify that vehicle commands reach the car and read back actual CAN values / Перевірка, що команди доходять до авто, зчитування фактичних значень CAN
 - **Diagnostic Export / Діагностика** — Full diagnostic bundle for troubleshooting / Повний діагностичний пакет для аналізу
 
-### Subscription (31-day free trial) / Підписка (31 день безкоштовно)
+### Subscription (14-day free trial) / Підписка (14 днів безкоштовно)
 
 - **Telegram Notifications / Telegram-сповіщення** — Automatic alerts for charging events, gun connection, trip summaries; bot registration with multi-user support / Автоматичні сповіщення про зарядку, підключення пістолета, підсумки поїздок; реєстрація бота з підтримкою кількох користувачів
 - **Home Assistant Integration / Інтеграція з Home Assistant** — Push live vehicle sensors to HA via webhook; voice-triggered HA service calls; HACS custom component included / Передача датчиків авто в HA через webhook; голосові команди для сервісів HA; HACS-компонент включено
 - **WiFi / 4G / Bluetooth Keep-Alive / Утримання WiFi / 4G / Bluetooth** — Automatically re-enables WiFi, mobile data, and Bluetooth after ignition off / Автоматично відновлює WiFi, мобільний інтернет та Bluetooth після вимкнення запалення
 
-Activate the trial from the **About** tab in the app. No payment required for the first 31 days.
+Activate the trial from the **About** tab in the app. No payment required for the first 14 days.
 
-Активуйте пробний період у вкладці **Про додаток**. Оплата не потрібна перші 31 день.
+Активуйте пробний період у вкладці **Про додаток**. Оплата не потрібна перші 14 днів.
 
 ## Supported Vehicles / Підтримувані автомобілі
 
@@ -66,7 +66,7 @@ Developed and tested on **BYD Song Plus EV 2025** (DiLink 5.0). Compatible with 
 | 13 | [Troubleshooting](documentation/en/13-troubleshooting.md) | [Вирішення проблем](documentation/ua/13-troubleshooting.md) | Common issues / Поширені проблеми |
 | 14 | [Telegram](documentation/en/14-telegram.md) | [Telegram](documentation/ua/14-telegram.md) | Telegram bot integration / Інтеграція з Telegram-ботом |
 | 15 | [Home Assistant](documentation/en/15-home-assistant.md) | [Home Assistant](documentation/ua/15-home-assistant.md) | HA webhook integration / Інтеграція з HA через webhook |
-| 16 | [Tiers (Free/TG-HA/Lite/Pro)](documentation/en/16-light-vs-pro.md) | [Рівні (Free/TG-HA/Lite/Pro)](documentation/ua/16-light-vs-pro.md) | Tier comparison, security / Порівняння рівнів, безпека |
+| 16 | [Free vs Subscription](documentation/en/16-tiers.md) | [Free vs Підписка](documentation/ua/16-tiers.md) | Tier comparison, security / Порівняння рівнів, безпека |
 | 17 | [Companion App](documentation/en/17-companion-app.md) | [Companion-додаток](documentation/ua/17-companion-app.md) | Phone app: pair, dashboard, control / Телефон: пара, дашборд, керування |
 | 18 | [Sentry Mode](documentation/en/18-sentry-mode.md) | [Режим Sentry](documentation/ua/18-sentry-mode.md) | Motion detection clips / Кліпи з виявленням руху |
 | 19 | [Live Camera](documentation/en/19-live-camera.md) | [Жива камера](documentation/ua/19-live-camera.md) | Direct car-to-phone streaming / Прямий стрім авто-телефон |

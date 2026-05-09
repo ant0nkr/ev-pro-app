@@ -3,7 +3,7 @@
 BYD EV Pro can connect to a Telegram bot that lets you check vehicle status, view battery details, capture camera photos and videos, and upload diagnostic logs — all from your phone via Telegram.
 
 > [!NOTE]
-> Telegram integration is available in the **Extended version** only (requires an active subscription or trial).
+> Telegram integration requires an active **Subscription** (or the 14-day free trial).
 
 ---
 

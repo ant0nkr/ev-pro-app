@@ -42,11 +42,11 @@ For a friendly, top-to-bottom tour of the whole ecosystem (car app, phone compan
 - **Debug Control Panel** — Developer tool for verifying that vehicle commands reach the car. Useful for diagnosing controls that don't seem to work. See [Diagnostics](11-diagnostics.md).
 - **Diagnostic Export and Reporting** — One-tap export of a full diagnostic bundle and Telegram-based bug reporting.
 
-### From your phone (Lite / Pro)
+### From your phone (Subscription)
 
 - **Companion App** — Live dashboard, remote control, trip history, paired with one QR scan. See [Companion App](17-companion-app.md).
-- **Phone Key (Pro)** — Walk-up keyless unlock, walk-away lock, with anti-relay protection.
-- **Remote start (Pro)** — Start the car from anywhere, even when fully off.
+- **Phone Key (T-Box)** — Walk-up keyless unlock, walk-away lock, with anti-relay protection.
+- **Remote start (T-Box)** — Start the car from anywhere, even when fully off.
 - **Sentry Mode** — Recorded event clips while parked, reviewed and downloaded from the phone. See [Sentry Mode](18-sentry-mode.md).
 - **Live Camera** — Direct car-to-phone live video. See [Live Camera](19-live-camera.md).
 
@@ -105,7 +105,7 @@ Documentation is updated alongside new releases to reflect the latest functional
 - [How It Works](00-how-it-works.md) — architecture diagram and new-user FAQ
 - [Installation](02-installation.md)
 - [Compatibility](12-compatibility.md)
-- [Free / TG-HA / Lite / Pro — tier comparison](16-light-vs-pro.md)
+- [Free vs Subscription — tier comparison](16-tiers.md)
 - [Companion App](17-companion-app.md)
 - [Sentry Mode](18-sentry-mode.md)
 - [Live Camera](19-live-camera.md)

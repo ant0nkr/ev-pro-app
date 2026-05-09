@@ -94,9 +94,9 @@ which cameras Sentry is using on the **Sentry > Status** screen.
   one from the phone.
 - It does not turn the car into a continuous CCTV. The pre-roll buffer is
   kept locally only.
-- It does not require the T-Box. You can run Sentry on Lite — but you will
-  only see notifications and clip lists when the head unit is on Wi-Fi or the
-  car is awake.
+- It does not require the T-Box. You can run Sentry without one — but you
+  will only see notifications and clip lists when the head unit is on Wi-Fi
+  or the car is awake.
 
 ---
 

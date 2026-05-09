@@ -6,11 +6,11 @@ dashboard, remote control, trip history, camera streaming, and Sentry review —
 from anywhere with internet.
 
 > [!NOTE]
-> The companion app is part of the **Lite** and **Pro** tiers. Both add the
-> phone app on top of the car app. **Pro** adds the T-Box hardware module for
-> 24/7 reachability, GPS history, keyless proximity unlock, and remote start
-> with the car fully off. See [Free / TG-HA / Lite / Pro](16-light-vs-pro.md)
-> for the side-by-side.
+> The companion app is part of the **Subscription**. Adding the optional
+> **T-Box** hardware module unlocks 24/7 reachability, GPS history, keyless
+> proximity unlock, and remote start with the car fully off — its features
+> require an active subscription. See [Free vs Subscription](16-tiers.md) for
+> the side-by-side.
 
 ---
 
@@ -51,9 +51,10 @@ If the QR expires before you scan, just generate a new one.
 ### What if I have no T-Box?
 
 Pairing works without a T-Box. The phone pairs directly with the car app over
-the cloud. You get the full feature set in [Lite](16-light-vs-pro.md), with the
-caveat that remote control commands only work while the car is on or its head
-unit is reachable on Wi-Fi.
+the cloud. You get the full Subscription feature set, with the caveat that
+remote control commands only work while the car is on or its head unit is
+reachable on Wi-Fi. See [Free vs Subscription](16-tiers.md) for the
+side-by-side of with vs. without T-Box.
 
 ### What if I have a T-Box?
 
@@ -89,7 +90,7 @@ One-tap remote actions from anywhere:
 - Open / close the trunk
 - Close the windows
 - Window ventilation (slight crack)
-- Remote start (Pro tier only — needs T-Box)
+- Remote start (requires T-Box)
 
 Sensitive commands can be gated behind Face ID, Touch ID, or your phone's
 biometric / passcode (configurable in Settings).
@@ -183,9 +184,9 @@ is using right now:
 | Yellow dot, "Last seen N minutes ago" | Car is offline; you see cached state |
 | Grey dot, "Reconnecting..." | Path is recovering after a network change |
 
-In **Pro** the path will most often be the T-Box. In **Lite** the path is the
-car's head unit on Wi-Fi. The app picks the best available automatically — you
-do not need to choose.
+With a T-Box, the path will most often be the T-Box. Without one, the path
+is the car's head unit on Wi-Fi. The app picks the best available
+automatically — you do not need to choose.
 
 ---
 
@@ -228,12 +229,12 @@ app.
 ### "Last seen 2 hours ago" but the car is at home
 
 - Check the car's Wi-Fi or T-Box internet — has it lost connectivity?
-- In Lite without T-Box, this is normal: the head unit goes to sleep when the
+- Without a T-Box, this is normal: the head unit goes to sleep when the
   car is off. State refreshes when you next start the car.
 
 ### Remote command spinning, no result
 
-- Lite tier without T-Box: the car must be on for control commands. Monitoring
+- Without a T-Box: the car must be on for control commands. Monitoring
   works while parked, but locks/climate need the car awake.
 - With T-Box: check Phone Key shows the T-Box online. If not, the T-Box may
   have lost its 4G connection — usually self-recovers within a minute.
@@ -250,7 +251,7 @@ app.
 ## See also
 
 - [How It Works](00-how-it-works.md)
-- [Free / TG-HA / Lite / Pro](16-light-vs-pro.md)
+- [Free vs Subscription](16-tiers.md)
 - [Sentry Mode](18-sentry-mode.md)
 - [Live Camera](19-live-camera.md)
 - [Compatibility](12-compatibility.md)

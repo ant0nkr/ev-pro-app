@@ -5,7 +5,7 @@ exactly what the car sees, with low latency, from anywhere with internet.
 
 > [!NOTE]
 > Live Camera is part of the [companion app](17-companion-app.md). Available
-> in the **Lite** and **Pro** tiers, on cars with compatible camera hardware.
+> with an active **Subscription**, on cars with compatible camera hardware.
 
 ---
 
@@ -37,7 +37,7 @@ without losing Sentry coverage.
 ## What you need
 
 - Companion app paired to the car ([Pairing](17-companion-app.md#pair-the-phone--once-via-qr))
-- Active **Lite** or **Pro** subscription
+- Active **Subscription**
 - Car powered on, **or** T-Box online with the camera service available
 - A reasonable internet connection on your phone (the car uploads video to
   it; cellular and Wi-Fi both work)

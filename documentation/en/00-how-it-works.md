@@ -6,7 +6,8 @@ are new to the project or you are trying to decide which tier fits you.
 
 If you already know the basics and want a feature list, jump to
 [Overview](01-overview.md). If you want a side-by-side of what is included in
-each tier, see [Free / TG-HA / Lite / Pro](16-light-vs-pro.md).
+Free vs Subscription (and what the optional T-Box adds), see
+[Free vs Subscription](16-tiers.md).
 
 ---
 
@@ -102,8 +103,8 @@ asleep. It runs the keyless proximity unlock too.
 **Optional but powerful.** Without a T-Box you can still use the companion app,
 but only while the car is on (or while the head unit is awake on Wi-Fi).
 
-> See [Free / TG-HA / Lite / Pro](16-light-vs-pro.md) for a feature-by-feature
-> comparison of with vs. without T-Box.
+> See [Free vs Subscription](16-tiers.md) for a feature-by-feature comparison
+> of with vs. without T-Box.
 
 ### Telegram bot
 
@@ -181,14 +182,16 @@ if you want more.
 | Sentry mode (motion detection clips) | Car app (events recorded locally; reviewed on phone) |
 | Live camera streaming to your phone | Car app + companion app |
 
-Tier names map to that list:
+The commercial model is intentionally simple:
 
-- **Free** — car app only.
-- **TG/HA** — car app + Telegram and/or Home Assistant.
-- **Lite** — adds the companion phone app, no T-Box.
-- **Pro** — adds the T-Box hardware module.
+- **Free** — car app only. Everything that runs locally on the head unit.
+- **Subscription** — single paid tier. Adds the Telegram bot, Home Assistant
+  integration, the companion phone app, and push notifications.
+- **+ T-Box** — optional hardware add-on, purchased separately. Adds 24/7
+  reachability, dedicated GPS, keyless proximity unlock, and remote start
+  with the car fully off. T-Box features require an active subscription.
 
-Detail: [Free / TG-HA / Lite / Pro](16-light-vs-pro.md).
+Detail: [Free vs Subscription](16-tiers.md).
 
 ---
 
@@ -235,7 +238,8 @@ parked — and what makes the keyless phone unlock work.
 
 No, only if you want any of: 24/7 reachability, live GPS tracking, keyless
 proximity unlock, remote start with the car fully off. Without a T-Box you can
-still monitor and control the car, but only while it is awake.
+still monitor and control the car, but only while it is awake. T-Box is a
+one-off hardware purchase; its features require an active subscription.
 
 ### Is my data safe?
 
@@ -292,7 +296,7 @@ and send it via Telegram. New models are added frequently from such reports.
 - [Companion App](17-companion-app.md)
 - [Sentry Mode](18-sentry-mode.md)
 - [Live Camera](19-live-camera.md)
-- [Free / TG-HA / Lite / Pro](16-light-vs-pro.md)
+- [Free vs Subscription](16-tiers.md)
 - [Telegram](14-telegram.md)
 - [Home Assistant](15-home-assistant.md)
 - [Compatibility](12-compatibility.md)
