@@ -41,6 +41,9 @@ Connect to the head unit from a computer with Android platform tools installed, 
 3. Open the head unit's **File Manager**, navigate to the USB drive, and tap the APK to install it.
 4. If prompted, allow installation from unknown sources.
 
+> [!TIP]
+> The first install needs Option A or B. From v2.0 onwards, future updates can be installed from inside the app — see [Updating the app](#updating-the-app) below.
+
 ---
 
 ## Step 3 — First Launch
@@ -95,6 +98,24 @@ If any step fails, consult [Troubleshooting](13-troubleshooting.md).
 
 ---
 
+## Updating the app
+
+> [!IMPORTANT]
+> In-app updates are **temporarily disabled** until the first fully stable v2.x release. Until then, please update manually using **Step 2 — Install the APK** above with the latest APK from
+> [GitHub Releases](https://github.com/ant0nkr/ev-pro-app/releases).
+
+When in-app updates are re-enabled, the flow will be:
+
+1. Open **About** in the app.
+2. If a new version is available, you see release notes and a **Download update** button.
+3. Tap to download (a progress bar is shown). When the APK is ready, the app launches the system installer to apply it.
+4. After install, BYD's system may re-add the app to the self-start restriction list — repeat **Step 4** above.
+
+If the in-app updater fails (rare; usually a transient download issue), fall back to **Step 2 — Install the APK** above using the latest APK from
+[GitHub Releases](https://github.com/ant0nkr/ev-pro-app/releases).
+
+---
+
 ## Uninstall
 
 To uninstall, go to **Settings > Apps** on the head unit, find **BYD EV Pro**, and tap **Uninstall**. This removes the app and all its data.
@@ -103,5 +124,7 @@ To uninstall, go to **Settings > Apps** on the head unit, find **BYD EV Pro**, a
 
 ## See Also
 
+- [How It Works](00-how-it-works.md)
 - [Compatibility](12-compatibility.md)
 - [Troubleshooting](13-troubleshooting.md)
+- [Companion App](17-companion-app.md)

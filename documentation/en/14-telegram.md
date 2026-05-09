@@ -12,13 +12,16 @@ BYD EV Pro can connect to a Telegram bot that lets you check vehicle status, vie
 | Command | Description |
 |---|---|
 | `/start` | Start the bot and see the welcome message |
-| `/register` | Link the bot to your car using your Installation ID |
+| `/register` | Link the bot to your car. From v2.0 you can link by scanning a QR code shown by the car app — no manual ID typing required |
 | `/unregister` | Unlink your Telegram account from the car |
-| `/report` | Get a current vehicle status report (SOC, range, temperatures, doors, TPMS, GPS with map) |
+| `/report` | Get a structured vehicle status report (SOC, range, temperatures, doors, TPMS, GPS with map) |
 | `/battery` | View battery cell voltage details, SoH, pack voltage, and charging state |
-| `/photo` | Capture a photo from the car's camera (panorama, front, or cam0) |
-| `/video` | Record a 10-second video from the car's camera |
+| `/photo` | Capture a photo from the car's camera (panorama, front, cabin, or all cameras) |
+| `/video` | Record a short video from the car's camera |
 | `/send_logs` | Upload diagnostic logs to the developer |
+
+> [!NOTE]
+> v2.0 added duplicate-command protection (sending the same command twice in a row will not double up), better delivery when the cloud has a transient issue (the bot has a backup channel), and panorama photo support.
 
 ---
 
@@ -55,7 +58,7 @@ Records a 10-second video from the panorama camera, uploads it, and sends it as 
 1. Open the app and go to **Settings > Telegram Bot**.
 2. Tap **Connect** to link the app to the Telegram relay.
 3. Open Telegram on your phone and start a conversation with the bot.
-4. Send `/register` and follow the instructions to link your car.
+4. Send `/register`. The bot will either let you scan the QR shown on the car screen (v2.0+) or guide you through the manual linking flow.
 
 Once registered, you can send any of the commands above to get information from your car.
 

@@ -1,14 +1,18 @@
 # BYD EV Pro
 
-Android application for BYD DiLink head units providing real-time EV diagnostics, climate control, voice assistant, and programmable automation.
+A small ecosystem for BYD electric vehicles: a car app on the DiLink head unit, an optional companion phone app, an optional T-Box hardware module, and Telegram / Home Assistant integrations.
 
-Runs directly on the head unit — no OBD adapter, no Bluetooth, no paired phone required. ADB access is required.
+The car app alone runs without a phone, an OBD adapter, or any cloud account. Add the phone app for remote control, Sentry mode and live camera. Add the T-Box for 24/7 connectivity, GPS tracking, keyless proximity unlock, and remote start with the car fully off.
+
+> New here? Read **[How It Works](documentation/en/00-how-it-works.md)** for a friendly overview, an architecture diagram, and answers to common new-user questions ("what is T-Box?", "do I need a phone?", "is internet required?").
 
 ---
 
-Android-додаток для головних пристроїв BYD DiLink з діагностикою електромобіля в реальному часі, клімат-контролем, голосовим помічником та програмованою автоматизацією.
+Невелика екосистема для електромобілів BYD: додаток на головному пристрої DiLink, опційний companion-додаток на телефон, опційний апаратний модуль T-Box та інтеграції з Telegram та Home Assistant.
 
-Працює безпосередньо на головному пристрої — без OBD-адаптера, без Bluetooth, без підключеного телефону. Потрібен ADB-доступ.
+Сам додаток в авто працює без телефону, без OBD-адаптера та без облікового запису у хмарі. Додайте додаток на телефон для віддаленого керування, режиму Sentry та живих камер. Додайте T-Box для постійного зв'язку, GPS-трекінгу, безключового доступу за наближенням та віддаленого запуску, коли авто повністю вимкнене.
+
+> Вперше тут? Почніть з **[Як це працює](documentation/ua/00-how-it-works.md)** — простий огляд, схема архітектури та відповіді на типові питання новачка ("що таке T-Box?", "чи потрібен телефон?", "чи потрібен інтернет?").
 
 ## Features / Функції
 
@@ -46,14 +50,15 @@ Developed and tested on **BYD Song Plus EV 2025** (DiLink 5.0). Compatible with 
 
 | # | Guide (EN) | Guide (UA) | Description / Опис |
 |---|---|---|---|
+| 00 | [How It Works](documentation/en/00-how-it-works.md) | [Як це працює](documentation/ua/00-how-it-works.md) | Architecture diagram + new-user FAQ / Схема та FAQ для новачків |
 | 01 | [Overview](documentation/en/01-overview.md) | [Огляд](documentation/ua/01-overview.md) | App description, features / Опис додатку, функції |
-| 02 | [Installation](documentation/en/02-installation.md) | [Встановлення](documentation/ua/02-installation.md) | Install, first launch / Встановлення, перший запуск |
+| 02 | [Installation](documentation/en/02-installation.md) | [Встановлення](documentation/ua/02-installation.md) | Install, first launch, in-app updates / Встановлення, перший запуск, оновлення з додатка |
 | 03 | [Dashboard](documentation/en/03-dashboard.md) | [Панель](documentation/ua/03-dashboard.md) | SOC, power flow, range / SOC, потік енергії, запас ходу |
 | 04 | [Climate](documentation/en/04-climate.md) | [Клімат](documentation/ua/04-climate.md) | AC, temperature, seats / Кондиціонер, температура, сидіння |
 | 05 | [Charging](documentation/en/05-charging.md) | [Зарядка](documentation/ua/05-charging.md) | Session tracking / Відстеження сесій |
 | 06 | [Trip History](documentation/en/06-trip-history.md) | [Поїздки](documentation/ua/06-trip-history.md) | Trip records / Записи поїздок |
 | 07 | [Automation](documentation/en/07-automation.md) | [Автоматизація](documentation/ua/07-automation.md) | Rules, sensors, actions / Правила, датчики, дії |
-| 08 | [Voice Assistant](documentation/en/08-voice-assistant.md) | [Голосовий асистент](documentation/ua/08-voice-assistant.md) | 36 commands, VOSK offline, PTT / 36 команд |
+| 08 | [Voice Assistant](documentation/en/08-voice-assistant.md) | [Голосовий асистент](documentation/ua/08-voice-assistant.md) | Bilingual offline voice / Двомовний офлайн-голос |
 | 09 | [Quick Actions](documentation/en/09-quick-actions.md) | [Швидкі дії](documentation/ua/09-quick-actions.md) | Floating overlay / Плаваюча панель |
 | 10 | [Settings](documentation/en/10-settings.md) | [Налаштування](documentation/ua/10-settings.md) | All settings / Усі налаштування |
 | 11 | [Diagnostics](documentation/en/11-diagnostics.md) | [Діагностика](documentation/ua/11-diagnostics.md) | Log viewer, debug panel, export / Перегляд логів, панель налагодження, експорт |
@@ -62,6 +67,9 @@ Developed and tested on **BYD Song Plus EV 2025** (DiLink 5.0). Compatible with 
 | 14 | [Telegram](documentation/en/14-telegram.md) | [Telegram](documentation/ua/14-telegram.md) | Telegram bot integration / Інтеграція з Telegram-ботом |
 | 15 | [Home Assistant](documentation/en/15-home-assistant.md) | [Home Assistant](documentation/ua/15-home-assistant.md) | HA webhook integration / Інтеграція з HA через webhook |
 | 16 | [Tiers (Free/TG-HA/Lite/Pro)](documentation/en/16-light-vs-pro.md) | [Рівні (Free/TG-HA/Lite/Pro)](documentation/ua/16-light-vs-pro.md) | Tier comparison, security / Порівняння рівнів, безпека |
+| 17 | [Companion App](documentation/en/17-companion-app.md) | [Companion-додаток](documentation/ua/17-companion-app.md) | Phone app: pair, dashboard, control / Телефон: пара, дашборд, керування |
+| 18 | [Sentry Mode](documentation/en/18-sentry-mode.md) | [Режим Sentry](documentation/ua/18-sentry-mode.md) | Motion detection clips / Кліпи з виявленням руху |
+| 19 | [Live Camera](documentation/en/19-live-camera.md) | [Жива камера](documentation/ua/19-live-camera.md) | Direct car-to-phone streaming / Прямий стрім авто-телефон |
 
 ## Home Assistant (HACS)
 
