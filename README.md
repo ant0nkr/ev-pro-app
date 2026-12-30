@@ -67,7 +67,7 @@ Developed and tested on **BYD Song Plus EV 2025** (DiLink 5.0). Compatible with 
 | 14 | [Telegram](documentation/en/14-telegram.md) | [Telegram](documentation/ua/14-telegram.md) | Telegram bot integration / Інтеграція з Telegram-ботом |
 | 15 | [Home Assistant](documentation/en/15-home-assistant.md) | [Home Assistant](documentation/ua/15-home-assistant.md) | HA webhook integration / Інтеграція з HA через webhook |
 | 16 | [Free vs Subscription](documentation/en/16-tiers.md) | [Free vs Підписка](documentation/ua/16-tiers.md) | Tier comparison, security / Порівняння рівнів, безпека |
-| 17 | [Companion App](documentation/en/17-companion-app.md) | [Companion-додаток](documentation/ua/17-companion-app.md) | Phone app: pair, dashboard, control / Телефон: пара, дашборд, керування |
+| 17 | [EV Pro Mobile](documentation/en/17-companion-app.md) | [EV Pro Mobile](documentation/ua/17-companion-app.md) | Phone app: pair, dashboard, control / Телефон: пара, дашборд, керування |
 | 18 | [Sentry Mode](documentation/en/18-sentry-mode.md) | [Режим Sentry](documentation/ua/18-sentry-mode.md) | Motion detection clips / Кліпи з виявленням руху |
 | 19 | [Live Camera](documentation/en/19-live-camera.md) | [Жива камера](documentation/ua/19-live-camera.md) | Direct car-to-phone streaming / Прямий стрім авто-телефон |
 

@@ -1,12 +1,12 @@
-# Companion App
+# EV Pro Mobile
 
-The BYD EV Pro Companion app runs on your Android or iOS phone. It pairs once
+EV Pro Mobile runs on your Android or iOS phone. It pairs once
 with the car app via a QR code on the car screen, then gives you a live
 dashboard, remote control, trip history, camera streaming, and Sentry review —
 from anywhere with internet.
 
 > [!NOTE]
-> The companion app is part of the **Subscription**. Adding the optional
+> EV Pro Mobile is part of the **Subscription**. Adding the optional
 > **T-Box** hardware module unlocks 24/7 reachability, GPS history, keyless
 > proximity unlock, and remote start with the car fully off — its features
 > require an active subscription. See [Free vs Subscription](16-tiers.md) for
@@ -159,7 +159,7 @@ played, downloaded and shared from the phone. See [Sentry Mode](18-sentry-mode.m
 ## Multi-car support
 
 If you have more than one BYD with the ecosystem set up, you can pair the
-companion app to each one. Switch between them from the top of the dashboard.
+EV Pro Mobile to each one. Switch between them from the top of the dashboard.
 Each car has its own pairing key, its own subscription state, and its own
 history.
 
@@ -204,11 +204,11 @@ notes and a download button.
 
 ## Background reliability — Android tips
 
-Android aggressively kills background apps. For the companion app to keep
+Android aggressively kills background apps. For EV Pro Mobile to keep
 proximity unlock and push notifications working, give it permission to run in
 the background:
 
-- Battery: **Don't optimize** for BYD EV Pro Companion
+- Battery: **Don't optimize** for EV Pro Mobile
 - Auto-start: **Allowed**
 - Background activity: **Allowed**
 
